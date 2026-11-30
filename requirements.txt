@@ -1,0 +1,7 @@
+ultralytics
+numpy
+scikit-learn
+folium
+plotly
+opencv-python
+pillow

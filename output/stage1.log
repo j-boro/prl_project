@@ -1,0 +1,135 @@
+2026-11-30 22:15:39,824 | detect | INFO | Detecting in zdjecia2
+2026-11-30 22:15:41,239 | detect | INFO | IMG_20260812_200621_593_3fb7f4_00051.jpg: tent conf=0.77
+2026-11-30 22:15:41,245 | detect | INFO | IMG_20260812_200622_589_3fb7f4_00052.jpg: tent conf=0.48
+2026-11-30 22:15:41,251 | detect | INFO | IMG_20260812_200623_636_3fb7f4_00053.jpg: tent conf=0.46
+2026-11-30 22:15:41,371 | detect | INFO | IMG_20260812_200646_693_3fb7f4_00076.jpg: tent conf=0.85
+2026-11-30 22:15:41,377 | detect | INFO | IMG_20260812_200647_602_3fb7f4_00077.jpg: tent conf=0.86
+2026-11-30 22:15:41,382 | detect | INFO | IMG_20260812_200648_610_3fb7f4_00078.jpg: tent conf=0.86
+2026-11-30 22:15:41,518 | detect | INFO | IMG_20260812_200714_595_3fb7f4_00104.jpg: mannequin conf=0.88
+2026-11-30 22:15:41,524 | detect | INFO | IMG_20260812_200715_606_3fb7f4_00105.jpg: mannequin conf=0.89
+2026-11-30 22:15:41,530 | detect | INFO | IMG_20260812_200716_599_3fb7f4_00106.jpg: mannequin conf=0.80
+2026-11-30 22:15:41,687 | detect | INFO | IMG_20260812_200746_604_3fb7f4_00136.jpg: mannequin conf=0.84
+2026-11-30 22:15:41,692 | detect | INFO | IMG_20260812_200747_604_3fb7f4_00137.jpg: mannequin conf=0.82
+2026-11-30 22:15:41,698 | detect | INFO | IMG_20260812_200748_671_3fb7f4_00138.jpg: mannequin conf=0.41
+2026-11-30 22:15:42,153 | detect | INFO | IMG_20260812_200915_609_3fb7f4_00225.jpg: mannequin conf=0.84
+2026-11-30 22:15:42,216 | detect | INFO | IMG_20260812_200927_635_3fb7f4_00237.jpg: mannequin conf=0.72
+2026-11-30 22:15:42,222 | detect | INFO | IMG_20260812_200928_610_3fb7f4_00238.jpg: mannequin conf=0.75
+2026-11-30 22:15:42,227 | detect | INFO | IMG_20260812_200929_619_3fb7f4_00239.jpg: tent conf=0.71
+2026-11-30 22:15:42,235 | detect | INFO | IMG_20260812_200930_598_3fb7f4_00240.jpg: tent conf=0.77
+2026-11-30 22:15:42,236 | detect | INFO | IMG_20260812_200930_598_3fb7f4_00240.jpg: mannequin conf=0.75
+2026-11-30 22:15:42,241 | detect | INFO | IMG_20260812_200931_605_3fb7f4_00241.jpg: tent conf=0.82
+2026-11-30 22:15:42,241 | detect | INFO | IMG_20260812_200931_605_3fb7f4_00241.jpg: mannequin conf=0.55
+2026-11-30 22:15:42,247 | detect | INFO | IMG_20260812_200932_667_3fb7f4_00242.jpg: tent conf=0.83
+2026-11-30 22:15:42,247 | detect | INFO | IMG_20260812_200932_667_3fb7f4_00242.jpg: mannequin conf=0.63
+2026-11-30 22:15:42,252 | detect | INFO | IMG_20260812_200933_596_3fb7f4_00243.jpg: tent conf=0.84
+2026-11-30 22:15:42,253 | detect | INFO | IMG_20260812_200933_596_3fb7f4_00243.jpg: mannequin conf=0.72
+2026-11-30 22:15:42,258 | detect | INFO | IMG_20260812_200934_605_3fb7f4_00244.jpg: tent conf=0.82
+2026-11-30 22:15:42,263 | detect | INFO | IMG_20260812_200935_596_3fb7f4_00245.jpg: tent conf=0.75
+2026-11-30 22:15:42,263 | detect | INFO | IMG_20260812_200935_596_3fb7f4_00245.jpg: mannequin conf=0.54
+2026-11-30 22:15:42,269 | detect | INFO | IMG_20260812_200936_597_3fb7f4_00246.jpg: tent conf=0.82
+2026-11-30 22:15:42,269 | detect | INFO | IMG_20260812_200936_597_3fb7f4_00246.jpg: mannequin conf=0.55
+2026-11-30 22:15:42,275 | detect | INFO | IMG_20260812_200937_618_3fb7f4_00247.jpg: tent conf=0.68
+2026-11-30 22:15:42,280 | detect | INFO | IMG_20260812_200938_612_3fb7f4_00248.jpg: tent conf=0.76
+2026-11-30 22:15:42,285 | detect | INFO | IMG_20260812_200939_600_3fb7f4_00249.jpg: tent conf=0.69
+2026-11-30 22:15:42,291 | detect | INFO | IMG_20260812_200940_641_3fb7f4_00250.jpg: mannequin conf=0.57
+2026-11-30 22:15:42,296 | detect | INFO | IMG_20260812_200941_610_3fb7f4_00251.jpg: mannequin conf=0.67
+2026-11-30 22:15:42,296 | detect | INFO | IMG_20260812_200941_610_3fb7f4_00251.jpg: tent conf=0.66
+2026-11-30 22:15:42,302 | detect | INFO | IMG_20260812_200942_597_3fb7f4_00252.jpg: tent conf=0.67
+2026-11-30 22:15:42,308 | detect | INFO | IMG_20260812_200943_604_3fb7f4_00253.jpg: tent conf=0.75
+2026-11-30 22:15:42,313 | detect | INFO | IMG_20260812_200944_613_3fb7f4_00254.jpg: tent conf=0.79
+2026-11-30 22:15:42,318 | detect | INFO | IMG_20260812_200945_689_3fb7f4_00255.jpg: tent conf=0.81
+2026-11-30 22:15:42,324 | detect | INFO | IMG_20260812_200946_593_3fb7f4_00256.jpg: tent conf=0.77
+2026-11-30 22:15:42,329 | detect | INFO | IMG_20260812_200947_610_3fb7f4_00257.jpg: tent conf=0.82
+2026-11-30 22:15:42,335 | detect | INFO | IMG_20260812_200948_600_3fb7f4_00258.jpg: tent conf=0.77
+2026-11-30 22:15:42,340 | detect | INFO | IMG_20260812_200949_595_3fb7f4_00259.jpg: tent conf=0.79
+2026-11-30 22:15:42,346 | detect | INFO | IMG_20260812_200950_611_3fb7f4_00260.jpg: tent conf=0.72
+2026-11-30 22:15:42,351 | detect | INFO | IMG_20260812_200951_597_3fb7f4_00261.jpg: tent conf=0.79
+2026-11-30 22:15:42,357 | detect | INFO | IMG_20260812_200952_610_3fb7f4_00262.jpg: tent conf=0.64
+2026-11-30 22:15:42,414 | detect | INFO | IMG_20260812_201003_637_3fb7f4_00273.jpg: tent conf=0.48
+2026-11-30 22:15:42,420 | detect | INFO | IMG_20260812_201004_613_3fb7f4_00274.jpg: tent conf=0.60
+2026-11-30 22:15:42,430 | detect | INFO | IMG_20260812_201006_616_3fb7f4_00276.jpg: tent conf=0.57
+2026-11-30 22:15:42,431 | detect | INFO | Detecting in zdjecia3
+2026-11-30 22:15:42,693 | detect | INFO | IMG_20260812_202047_507_3fb7f4_00325.jpg: mannequin conf=0.80
+2026-11-30 22:15:42,699 | detect | INFO | IMG_20260812_202048_516_3fb7f4_00326.jpg: mannequin conf=0.87
+2026-11-30 22:15:42,704 | detect | INFO | IMG_20260812_202049_514_3fb7f4_00327.jpg: mannequin conf=0.85
+2026-11-30 22:15:42,710 | detect | INFO | IMG_20260812_202050_522_3fb7f4_00328.jpg: mannequin conf=0.80
+2026-11-30 22:15:42,841 | detect | INFO | IMG_20260812_202115_505_3fb7f4_00353.jpg: tent conf=0.88
+2026-11-30 22:15:42,846 | detect | INFO | IMG_20260812_202116_546_3fb7f4_00354.jpg: tent conf=0.86
+2026-11-30 22:15:42,851 | detect | INFO | IMG_20260812_202117_520_3fb7f4_00355.jpg: tent conf=0.84
+2026-11-30 22:15:43,617 | detect | INFO | Saved detections to output/detections.csv
+2026-11-30 22:15:43,997 | locate | INFO | Loaded telemetry for 502 photos
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200621_593_3fb7f4_00051.jpg: tent at 52.2386836, 16.2342890
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200622_589_3fb7f4_00052.jpg: tent at 52.2386849, 16.2343002
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200623_636_3fb7f4_00053.jpg: tent at 52.2386949, 16.2343064
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200646_693_3fb7f4_00076.jpg: tent at 52.2386907, 16.2343039
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200647_602_3fb7f4_00077.jpg: tent at 52.2386872, 16.2343001
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200648_610_3fb7f4_00078.jpg: tent at 52.2386877, 16.2343039
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200714_595_3fb7f4_00104.jpg: mannequin at 52.2388131, 16.2350044
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200715_606_3fb7f4_00105.jpg: mannequin at 52.2388106, 16.2350400
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200716_599_3fb7f4_00106.jpg: mannequin at 52.2388173, 16.2350551
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200746_604_3fb7f4_00136.jpg: mannequin at 52.2387941, 16.2350381
+2026-11-30 22:15:43,997 | locate | INFO | IMG_20260812_200747_604_3fb7f4_00137.jpg: mannequin at 52.2387888, 16.2350284
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200748_671_3fb7f4_00138.jpg: mannequin at 52.2387951, 16.2350214
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200915_609_3fb7f4_00225.jpg: mannequin at 52.2388104, 16.2349618
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200927_635_3fb7f4_00237.jpg: taken at 71 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200928_610_3fb7f4_00238.jpg: taken at 74 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200929_619_3fb7f4_00239.jpg: taken at 78 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200930_598_3fb7f4_00240.jpg: taken at 81 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200930_598_3fb7f4_00240.jpg: taken at 81 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200931_605_3fb7f4_00241.jpg: taken at 84 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200931_605_3fb7f4_00241.jpg: taken at 84 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200932_667_3fb7f4_00242.jpg: taken at 88 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200932_667_3fb7f4_00242.jpg: taken at 88 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200933_596_3fb7f4_00243.jpg: taken at 89 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200933_596_3fb7f4_00243.jpg: taken at 89 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200934_605_3fb7f4_00244.jpg: taken at 93 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200935_596_3fb7f4_00245.jpg: taken at 96 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200935_596_3fb7f4_00245.jpg: taken at 96 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200936_597_3fb7f4_00246.jpg: taken at 98 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200936_597_3fb7f4_00246.jpg: taken at 98 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200937_618_3fb7f4_00247.jpg: taken at 100 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200938_612_3fb7f4_00248.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200939_600_3fb7f4_00249.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200940_641_3fb7f4_00250.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200941_610_3fb7f4_00251.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200941_610_3fb7f4_00251.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200942_597_3fb7f4_00252.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200943_604_3fb7f4_00253.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200944_613_3fb7f4_00254.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200945_689_3fb7f4_00255.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200946_593_3fb7f4_00256.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200947_610_3fb7f4_00257.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200948_600_3fb7f4_00258.jpg: taken at 102 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200949_595_3fb7f4_00259.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200950_611_3fb7f4_00260.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200951_597_3fb7f4_00261.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_200952_610_3fb7f4_00262.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_201003_637_3fb7f4_00273.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_201004_613_3fb7f4_00274.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_201006_616_3fb7f4_00276.jpg: taken at 101 m (too high), detection skipped
+2026-11-30 22:15:43,998 | locate | INFO | IMG_20260812_202047_507_3fb7f4_00325.jpg: mannequin at 52.2385324, 16.2343904
+2026-11-30 22:15:43,999 | locate | INFO | IMG_20260812_202048_516_3fb7f4_00326.jpg: mannequin at 52.2385241, 16.2344053
+2026-11-30 22:15:43,999 | locate | INFO | IMG_20260812_202049_514_3fb7f4_00327.jpg: mannequin at 52.2385240, 16.2344153
+2026-11-30 22:15:43,999 | locate | INFO | IMG_20260812_202050_522_3fb7f4_00328.jpg: mannequin at 52.2385255, 16.2344264
+2026-11-30 22:15:43,999 | locate | INFO | IMG_20260812_202115_505_3fb7f4_00353.jpg: tent at 52.2387163, 16.2346371
+2026-11-30 22:15:43,999 | locate | INFO | IMG_20260812_202116_546_3fb7f4_00354.jpg: tent at 52.2387189, 16.2346384
+2026-11-30 22:15:43,999 | locate | INFO | IMG_20260812_202117_520_3fb7f4_00355.jpg: tent at 52.2387238, 16.2346192
+2026-11-30 22:15:43,999 | locate | INFO | Saved geolocated detections to output/detections_geo.csv
+2026-11-30 22:15:45,087 | merge | INFO | zdjecia2: mannequin at 52.2388104, 16.2350284 (7 sightings)
+2026-11-30 22:15:45,088 | merge | INFO | zdjecia2: tent at 52.2386875, 16.2343021 (6 sightings)
+2026-11-30 22:15:45,088 | merge | INFO | zdjecia3: mannequin at 52.2385248, 16.2344103 (4 sightings)
+2026-11-30 22:15:45,089 | merge | INFO | zdjecia3: tent at 52.2387189, 16.2346371 (3 sightings)
+2026-11-30 22:15:45,089 | merge | INFO | Saved 4 targets to output/targets.csv
+2026-11-30 22:15:45,171 | drop | INFO | Release at 50 m, 15.0 m/s: payload falls 3.62 s and travels 38.5 m forward
+2026-11-30 22:15:45,171 | drop | INFO | mannequin at 52.2388104, 16.2350284 -> release at 52.2384647, 16.2350284
+2026-11-30 22:15:45,172 | drop | INFO | tent at 52.2386874, 16.234302 -> release at 52.2383417, 16.2343020
+2026-11-30 22:15:45,172 | drop | INFO | mannequin at 52.2385248, 16.2344103 -> release at 52.2381791, 16.2344103
+2026-11-30 22:15:45,172 | drop | INFO | tent at 52.2387189, 16.2346371 -> release at 52.2383732, 16.2346371
+2026-11-30 22:15:45,172 | drop | INFO | Saved drop points to output/drop_points.csv
+2026-11-30 22:15:45,243 | mosaic | INFO | zdjecia2: 236 photos used for the map
+2026-11-30 22:15:47,001 | mosaic | INFO | Saved mosaic_zdjecia2.png (1388 x 966 px, 347 x 242 m)
+2026-11-30 22:15:47,011 | mosaic | INFO | zdjecia3: 226 photos used for the map
+2026-11-30 22:15:48,780 | mosaic | INFO | Saved mosaic_zdjecia3.png (1423 x 966 px, 356 x 242 m)
+2026-11-30 22:15:49,088 | make_map | INFO | Map saved to output/map.html
+2026-11-30 22:15:49,458 | view3d | INFO | Saved output/view3d_zdjecia2.html
+2026-11-30 22:15:49,533 | view3d | INFO | Saved output/view3d_zdjecia3.html

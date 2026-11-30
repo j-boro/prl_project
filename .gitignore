@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# training runs (weights and plots are copied to model/)
+runs/
+*.pt
+!model/best.pt
+!output/stage1.log
